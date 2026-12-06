@@ -1,0 +1,48 @@
+{
+  "Version": 3,
+  "FileReferences": {
+    "Moc": "yuki.moc3",
+    "Textures": [
+      "textures/texture_00.png"
+    ],
+    "Physics": "yuki.physics3.json",
+    "DisplayInfo": "yuki.cdi3.json",
+    "Expressions": [
+      { "Name": "Happy", "File": "expressions/happy.exp3.json" },
+      { "Name": "Angry", "File": "expressions/angry.exp3.json" },
+      { "Name": "Sad", "File": "expressions/sad.exp3.json" },
+      { "Name": "Shy", "File": "expressions/shy.exp3.json" },
+      { "Name": "Surprised", "File": "expressions/surprised.exp3.json" },
+      { "Name": "Laugh", "File": "expressions/laugh.exp3.json" },
+      { "Name": "Sleepy", "File": "expressions/sleepy.exp3.json" },
+      { "Name": "Playful", "File": "expressions/playful.exp3.json" }
+    ],
+    "Motions": {
+      "Idle": [
+        { "File": "motions/idle_01.motion3.json" }
+      ],
+      "TapHead": [
+        { "File": "motions/tap_head_01.motion3.json" }
+      ],
+      "TapBody": [
+        { "File": "motions/tap_body_01.motion3.json" }
+      ]
+    }
+  },
+  "Groups": [
+    {
+      "Target": "Parameter",
+      "Name": "EyeBlink",
+      "Ids": ["ParamEyeLOpen", "ParamEyeROpen"]
+    },
+    {
+      "Target": "Parameter",
+      "Name": "LipSync",
+      "Ids": ["ParamMouthOpenY"]
+    }
+  ],
+  "HitAreas": [
+    { "Id": "HitAreaHead", "Name": "Head" },
+    { "Id": "HitAreaBody", "Name": "Body" }
+  ]
+}

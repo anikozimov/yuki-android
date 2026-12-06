@@ -1,0 +1,13 @@
+{
+  "Type": "Live2D Expression",
+  "FadeInTime": 0.3,
+  "FadeOutTime": 0.3,
+  "Parameters": [
+    { "Id": "ParamEyeLSmile", "Value": 0.8, "Blend": "Add" },
+    { "Id": "ParamEyeRSmile", "Value": 0.8, "Blend": "Add" },
+    { "Id": "ParamBrowLY", "Value": 0.35, "Blend": "Add" },
+    { "Id": "ParamBrowRY", "Value": 0.35, "Blend": "Add" },
+    { "Id": "ParamMouthForm", "Value": 0.9, "Blend": "Overwrite" },
+    { "Id": "ParamCheek", "Value": 0.5, "Blend": "Overwrite" }
+  ]
+}

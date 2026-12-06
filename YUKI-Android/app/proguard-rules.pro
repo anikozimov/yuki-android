@@ -1,0 +1,3 @@
+-keep class com.live2d.sdk.cubism.** { *; }
+-dontwarn com.live2d.sdk.cubism.**
+-keep class uz.yuki.companion.core.database.** { *; }

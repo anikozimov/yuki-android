@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">YUKI</string>
+    <string name="overlay_channel_name">YUKI Companion</string>
+    <string name="overlay_channel_description">Keeps YUKI floating companion active on your screen</string>
+    <string name="overlay_notification_title">YUKI siz bilan</string>
+    <string name="overlay_notification_text">YUKI ekranda faol. Yashirish yoki sozlash uchun bosing.</string>
+    <string name="action_show_yuki">Ko\'rsatish</string>
+    <string name="action_hide_yuki">Yashirish</string>
+    <string name="action_stop_yuki">To\'xtatish</string>
+</resources>
