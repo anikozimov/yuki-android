@@ -32,9 +32,9 @@ class BehaviorEngine(
         }
 
         if (settings.dndEnabled) {
-            return if (currentAction != BehaviorAction.SITTING && currentAction != BehaviorAction.IDLE) {
-                record(BehaviorAction.SITTING, now)
-                BehaviorDecision(BehaviorAction.SITTING)
+            return if (currentAction != BehaviorAction.SIT_DOWN && currentAction != BehaviorAction.IDLE) {
+                record(BehaviorAction.SIT_DOWN, now)
+                BehaviorDecision(BehaviorAction.SIT_DOWN)
             } else null
         }
 

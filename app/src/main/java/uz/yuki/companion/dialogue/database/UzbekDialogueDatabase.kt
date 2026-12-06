@@ -19,7 +19,7 @@ object UzbekDialogueDatabase {
         DialogueEntry("rc_1", DialogueCategory.RANDOM_CHAT, "Bilasizmi, {name}, telefon ekranining burchagidan dunyoni kuzatish juda qiziq!", setOf(DominantMood.PLAYFUL), YukiAnimation.LOOKING_AROUND),
         DialogueEntry("rc_2", DialogueCategory.RANDOM_CHAT, "Qishki sviterim issiq, lekin ba'zan qor uchqunlari bilan o'ynagim keladi.", setOf(DominantMood.NEUTRAL, DominantMood.HAPPY), YukiAnimation.RANDOM_PLAYFUL),
         DialogueEntry("rc_3", DialogueCategory.RANDOM_CHAT, "Agar zerikib qolsangiz, shunchaki boshimni silab qo'ying, darrov kayfiyatim ko'tariladi!", setOf(DominantMood.AFFECTIONATE), YukiAnimation.SHY_REACTION),
-        DialogueEntry("rc_4", DialogueCategory.RANDOM_CHAT, "{name}, siz telefonni juda tez aylantiryapsiz, boshim aylanib ketdi-ku!", setOf(DominantMood.SURPRISED, DominantMood.PLAYFUL), YukiAnimation.SURPRISED_REACTION),
+        DialogueEntry("rc_4", DialogueCategory.RANDOM_CHAT, "{name}, siz telefonni juda tez aylantiryapsiz, boshim aylanib ketdi-ku!", setOf(DominantMood.PLAYFUL, DominantMood.PLAYFUL), YukiAnimation.SURPRISED_REACTION),
         DialogueEntry("rc_5", DialogueCategory.RANDOM_CHAT, "Bugun internetsiz ham bemalol suhbatlasha olamiz — faqat ikkalamiz!", setOf(DominantMood.HAPPY), YukiAnimation.HAPPY_REACTION),
 
         // 3. QUESTIONS

@@ -223,7 +223,7 @@ class YukiOverlayService : LifecycleService() {
                 overlayManager.updateFrame(app.animationController.frame.value)
 
                 val isIdle = currentBehaviorAction == BehaviorAction.IDLE ||
-                    currentBehaviorAction == BehaviorAction.SITTING ||
+                    currentBehaviorAction == BehaviorAction.SIT_DOWN ||
                     currentBehaviorAction == BehaviorAction.SLEEP
                 val fps = when {
                     powerSave -> 12
